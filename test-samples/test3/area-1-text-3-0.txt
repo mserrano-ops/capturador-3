@@ -1,0 +1,9 @@
+level page_num block_num par_num line_num word_num left top width height conf text 
+5     1     15     1     8     1     25     470     29     13     84     Appt     
+5     1     15     1     8     2     60     471     27     12     94     type     
+5     1     15     1     8     3     197     470     54     10     95     FOLLOW     
+5     1     15     1     8     4     256     470     16     10     95     UP     
+5     1     15     1     8     5     277     470     13     10     96     20     
+5     1     15     1     8     6     295     470     17     11     96     (20     
+5     1     15     1     8     7     317     470     24     13     96     min)     
+5     1     15     1     9     3     197     490     85     30     87     GONZALEZ_A     
